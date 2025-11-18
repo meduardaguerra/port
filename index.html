@@ -10,15 +10,38 @@
     header h1 { margin: 0; font-size: 2.5rem; }
     header p { margin-top: 10px; font-size: 1.1rem; }
 
+    nav { margin-top: 15px; }
+    nav a {
+      color: #fff; 
+      margin: 0 10px; 
+      text-decoration: none; 
+      font-weight: bold;
+    }
+
     .container { width: 90%; max-width: 1100px; margin: 40px auto; }
 
     .section-title { font-size: 1.8rem; margin-bottom: 20px; color: #333; }
 
-    .about, .projects, .contact { background: #fff; padding: 25px; margin-bottom: 30px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    .about, .projects, .contact {
+      background: #fff;
+      padding: 25px;
+      margin-bottom: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
 
-    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
 
-    .project-card { background: #fafafa; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    .project-card {
+      background: #fafafa;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
     .project-card h3 { margin-top: 0; }
     .project-card a { display: inline-block; margin-top: 10px; color: #1a73e8; text-decoration: none; }
 
@@ -29,12 +52,17 @@
   <header>
     <h1>Maria Eduarda</h1>
     <p>Portfólio • Desenvolvedora | Estudante | Projetos Web</p>
+
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="curriculo.html">Currículo</a>
+    </nav>
   </header>
 
   <div class="container">
     <section class="about">
       <h2 class="section-title">Sobre mim</h2>
-      <p>Olá! Meu nome é Maria Eduarda e este é meu portfólio. Aqui você encontra meus projetos, habilidades e formas de contato. Sinta-se à vontade para explorar e conhecer um pouco do meu trabalho!</p>
+      <p>Olá! Meu nome é Maria Eduarda e este é meu portfólio. Aqui você encontra meus projetos, habilidades e forma de contato. Explore e conheça meu trabalho!</p>
     </section>
 
     <section class="projects">
@@ -42,20 +70,20 @@
       <div class="projects-grid">
         <div class="project-card">
           <h3>Projeto 1</h3>
-          <p>Descrição breve do projeto. Explique o que você fez, quais ferramentas usou e o resultado.</p>
-          <a href="#" target="_blank">Ver projeto</a>
+          <p>Descrição breve do projeto.</p>
+          <a href="#">Ver projeto</a>
         </div>
 
         <div class="project-card">
           <h3>Projeto 2</h3>
-          <p>Descrição breve do projeto. Este espaço pode mostrar seu crescimento e criatividade.</p>
-          <a href="#" target="_blank">Ver projeto</a>
+          <p>Descrição breve do projeto.</p>
+          <a href="#">Ver projeto</a>
         </div>
 
         <div class="project-card">
           <h3>Projeto 3</h3>
-          <p>Outro exemplo de trabalho seu. Pode ser código, design, ou outro tipo de criação.</p>
-          <a href="#" target="_blank">Ver projeto</a>
+          <p>Descrição breve do projeto.</p>
+          <a href="#">Ver projeto</a>
         </div>
       </div>
     </section>
